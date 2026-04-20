@@ -1,8 +1,9 @@
 # BetterPonder
+![BetterPonder_mod_icon.png](BetterPonder_mod_icon.png)
 
 ### AI assisted
 
-Little QOL improvement to the mod Ponder
+Little QoL improvement to the mod Ponder
 
 
 ### SpeedUp
