@@ -197,10 +197,10 @@ publishing {
     repositories {
         maven { url = "https://raw.githubusercontent.com/Fuzss/modresources/main/maven/" }
         maven { url = "https://maven.createmod.net" }
-        flatDir {
-            dir 'D:/Users/minecraftgive/Desktop/betterponder-template/lib/ponder-neoforge-1.0.81+mc1.21.1-sources.jar'
-            dir 'D:/Users/minecraftgive/Desktop/betterponder-template/lib/create-1.21.1-6.0.10-279-sources.jar'
-        }
+//        flatDir {
+//            dir 'D:/Users/minecraftgive/Desktop/betterponder-template/lib/ponder-neoforge-1.0.81+mc1.21.1-sources.jar'
+//            dir 'D:/Users/minecraftgive/Desktop/betterponder-template/lib/create-1.21.1-6.0.10-279-sources.jar'
+//        }
     }
 }
 
