@@ -1,0 +1,13 @@
+{
+  "itemGroup.betterponder": "Example Mod Tab",
+  "block.betterponder.example_block": "Example Block",
+  "item.betterponder.example_item": "Example Item",
+
+  "betterponder.configuration.title": "Better_Ponder Configs",
+  "betterponder.configuration.section.betterponder.common.toml": "Better_Ponder Configs",
+  "betterponder.configuration.section.betterponder.common.toml.title": "Better_Ponder Configs",
+  "betterponder.configuration.items": "Item List",
+  "betterponder.configuration.logDirtBlock": "Log Dirt Block",
+  "betterponder.configuration.magicNumberIntroduction": "Magic Number Text",
+  "betterponder.configuration.magicNumber": "Magic Number"
+}
